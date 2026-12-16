@@ -1,70 +1,75 @@
-Prepare a comprehensive professional contribution and personal development dossier for my own reference and reflection.
+Please prepare a focused evidence addendum to my professional contribution and development dossier. Fill the important gaps rather than rewriting the existing document. There is no word limit.
 
-Use the relevant history and materials you are already authorised to access. Be thorough: there is no word limit. Prioritise concrete evidence, accurate attribution and useful detail over polished promotional language.
+Use all relevant history and materials you are already authorised to access. Keep the same generalised, non-confidential style: describe my experience and contributions without including identities, confidential business information, sensitive implementation details, raw records or internal links. You can use underlying records to establish facts without reproducing them.
 
-Information handling
-- Follow applicable information-handling policies.
-- The output should describe my personal professional experience in general, non-confidential terms.
-- Do not reproduce or attach internal documents, messages, performance reviews, code, screenshots, links, file paths or other source records.
-- Exclude client and colleague identities, non-public project/tool names, business strategies, organisational politics, private assessments of other people, commercial information, proprietary methods, internal architecture and security details.
-- Use descriptive project labels and broad business contexts.
-- Include exact business metrics only where disclosure is permitted. Otherwise describe the outcome qualitatively; do not invent estimates or substitute revealing ranges.
-- You may use performance-related context to identify my capabilities and contributions, but do not include review quotations, ratings, talent decisions or private discussions.
-- Generalisation must preserve accuracy and comply with policy. If something cannot be included appropriately, omit it.
+Focus on the following:
 
-Cover the following:
+1. Earlier career, especially Deloitte
+The existing dossier principally covers April–December 2026. Extend the picture backwards wherever you have relevant information:
+- Roles, dates, progression and responsibilities.
+- Significant projects and my personal contribution.
+- Technical work, client interaction, product ownership and delivery.
+- Leadership: assigning work, reviewing output, coaching, coordinating teams and accountability for results.
+- Outcomes and evidence of increasing responsibility.
 
-1. Professional overview and chronology
-Summarise my roles, responsibilities, progression, domains and changing scope. Explain what I actually do, beyond job titles.
+If earlier-career information is unavailable, identify the specific facts I need to supply. Do not reconstruct a career history from assumptions.
 
-2. Detailed project and contribution portfolio
-For each substantial example, explain:
-- The general problem or opportunity.
-- What I personally conceived, designed, built, analysed, led or delivered.
-- What others contributed, where necessary to avoid overstating my ownership.
-- The methods and generally describable technologies involved.
-- Important decisions, trade-offs and challenges.
-- Whether it remained an idea, prototype or demonstration, or reached operational use.
-- Outcomes, adoption and continuing responsibilities, where permissible.
+2. My personal technical capability
+Build a concrete picture of what I can personally explain, design, inspect, modify and debug, particularly in Python, SQL, application development, data engineering and AI systems.
 
-3. Technical capability
-Assess the depth of my hands-on experience in programming, data, analytics, application development and systems integration.
+Distinguish:
+- Decisions and reasoning demonstrably mine.
+- Work I performed directly.
+- Work produced by agents that I meaningfully reviewed or corrected.
+- Work delegated where my technical understanding has not been demonstrated.
 
-Pay particular attention to evidence of software engineering: architecture decisions, testing, version control, deployment, monitoring, maintenance, debugging, reliability and collaboration with engineers.
+Use examples of technical decisions, difficult debugging and corrections to agent output. Agent use should be described accurately. Neither code volume nor commit ownership establishes unaided coding fluency; mark that as unassessed where necessary.
 
-Distinguish what I independently delivered, what I delivered with assistance, what I supervised, and what I merely encountered. Describe AI-assisted development accurately without assuming it either proves or invalidates engineering capability.
+3. Three detailed contribution case studies
+Use the web platform, agentic research, and whichever third example best demonstrates a different capability, including an earlier-career example if suitable.
 
-4. AI practice
-Describe how I identify useful applications of AI, build with it, evaluate results and improve workflows. Cover relevant experience with agents, extraction, retrieval, tool use, evaluation and automation where supported.
+For each, cover:
+- The problem, intended users and initial constraints.
+- My actual ownership and others’ contributions.
+- Important technical or product decisions, alternatives considered and trade-offs.
+- A difficult failure or disagreement, what I did, and why.
+- How correctness and usefulness were assessed.
+- What reached operational use, what remained experimental, and continuing responsibilities.
+- What changed for users as a result.
 
-Explain how my working practices have evolved, which practices others adopted, and how I judge whether an approach actually works.
+Give enough detail to explain and defend the work in a substantive professional discussion, while keeping confidential implementation details out.
 
-5. Leadership and business judgement
-Identify examples of:
-- Technical, project and people leadership, distinguishing these clearly.
-- Prioritisation and decisions under ambiguity.
-- Understanding business needs and translating them into practical solutions.
-- Influencing, communicating, teaching and resolving disagreement.
-- Taking responsibility for outcomes and enabling others to deliver.
+4. Adoption and outcomes
+Strengthen the evidence of practical usefulness:
+- Repeat use and sustained adoption.
+- Workflows replaced or materially improved.
+- Decisions or actions supported.
+- Successful handovers and reduced reliance on me.
+- Practices other people actually adopted.
 
-Translate relevant experience into general professional capabilities without revealing internal relationships, disputes or political strategies.
+Separate delivered functionality, positive feedback, observed adoption and demonstrated outcomes. Use appropriate quantitative evidence where permissible; otherwise give concrete qualitative examples. Where measurement was inconclusive, explain what can and cannot be concluded.
 
-6. Strengths, working preferences and development areas
-Explain which types of problems and responsibilities I appear most effective at and why.
+5. Evaluation and testing quality
+For the strongest examples, explain:
+- How correct answers or acceptance criteria were established.
+- What I personally checked.
+- Whether labels and test cases received human review.
+- How development, regression and held-out cases were separated.
+- What “independent review” actually involved.
+- Specific consequential defects or misleading results the checks caught.
+- Important limitations in sample size, independence or generalisability.
 
-Separate preferences I have explicitly expressed from your inferences. Identify limitations, missing experience and areas where the available evidence is weak.
+Focus on meaningful assurance rather than test counts or headline accuracy alone.
 
-7. Evidence bank
-Produce a structured matrix:
-Capability | Generalised example | My contribution | Outcome | Evidence strength
+6. Clarifications and corrections
+Identify statements in the original dossier that need correction, qualification or confirmation, particularly delivery status, ownership, leadership scope and technical proficiency.
 
-Mark evidence as clearly supported, partially supported or inferred. Keep underlying sources within the authorised environment; do not include source extracts or internal references.
-
-8. Clarifications
-List factual questions I could answer to improve completeness or resolve uncertainty. Do not fill gaps with flattering assumptions.
+Also distinguish enduring preferences I explicitly expressed from situational preferences or your interpretations. Treat statements about what my “next step” should be as hypotheses for my review.
 
 Finish with:
-- A concise professional profile.
-- The strongest examples of my contribution.
-- The most important development gaps.
-- A brief list of broad information categories omitted for confidentiality, without revealing the omitted details.
+- The strongest additional facts established.
+- Three completed case studies.
+- A short assessment of remaining evidence gaps versus genuine experience gaps.
+- A prioritised list of questions only I can answer.
+
+Be candid and proportionate. Preserve useful detail, avoid promotional inflation, and do not turn every uncertainty into a negative conclusion.
